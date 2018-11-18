@@ -1,3 +1,8 @@
-### Pipeline examples
+## Getting started
 
-[Android](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
+* [Home](https://github.com/Dinomite-Studios/unity-build-task/wiki)
+* [Setup](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup)
+
+## Pipeline examples
+
+* [Android](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
