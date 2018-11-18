@@ -1,1 +1,0 @@
-To get started with Unity builds on Azure DevOps, please install the extension ["Unity Build" found in the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=DinomiteStudios.64e90d50-a9c0-11e8-a356-d3eab7857116). Once you have done that, you are ready to start building your first Unity CI pipeline.
