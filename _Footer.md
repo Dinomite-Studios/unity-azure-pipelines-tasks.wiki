@@ -1,1 +1,1 @@
-Anything unclear or inaccurate? Please let us know at dino@dinomitestudios.com
+Anything unclear or inaccurate? Please let us know at dino@dinomitestudios.com or file an issue.
