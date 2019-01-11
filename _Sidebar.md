@@ -6,4 +6,9 @@
 
 ## Pipeline examples
 
+* [PC & Mac Standalone](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
+* [iOS](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
+* [tvOS](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
 * [Android](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
+* [Universal Windows Platform](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
+* [WebGL](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
