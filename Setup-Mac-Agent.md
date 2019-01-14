@@ -1,6 +1,6 @@
 Please follow the official documentation on how to ["Deploy an agent on Windows"](https://docs.microsoft.com/en-us/azure/devops/pipelines/agents/v2-windows?view=vsts) for use in your Azure DevOps organization. Once you have done that, please navigate the Windows Explorer to the agent's root directory and create a `.env` file, if it does not exist yet.
 
-![.env file in agent root folder](https://github.com/Dinomite-Studios/unity-build-task/blob/master/Wiki/agent_setup_mac_os_env_file.PNG)
+![.env file in agent root folder](https://github.com/Dinomite-Studios/unity-build-task/blob/master/Wiki/agent_setup_mac_os_env_file.png)
 
 Once you have the file in place, open it for editing in a text editor and add the environment variable `UNITYHUB_EDITORS_FOLDER_LOCATION` to it and set the value to the path where all your editors can be found.
 
