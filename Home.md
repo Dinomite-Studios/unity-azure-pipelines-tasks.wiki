@@ -7,4 +7,4 @@ Please install the extension ["Unity Build"](https://marketplace.visualstudio.co
 If you are going to build projects targeting iOS, tvOS or macOS, you'll need a Mac agent. For all other platforms, you can use a Windows agent to build your projects. Depending on what your requirements are, please follow these instructions to setup a custom build agent:
 
 * [Setup Windows Agent](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup-Windows-Agent)
-* [Setup Mac Agent](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup-Mac-Agent)
+* [Setup macOS Agent](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup-macOS-Agent)
