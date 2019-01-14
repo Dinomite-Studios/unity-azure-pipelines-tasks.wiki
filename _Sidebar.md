@@ -1,5 +1,3 @@
-## Getting started
-
 * [Home](https://github.com/Dinomite-Studios/unity-build-task/wiki)
 * [Setup Windows Agent](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup-Windows-Agent)
 * [Setup macOS Agent](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup-macOS-Agent)
@@ -12,6 +10,3 @@
 * [Android](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
 * [Universal Windows Platform](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
 * [WebGL](https://github.com/Dinomite-Studios/unity-build-task/wiki/Android-Pipeline)
-
-## Pipeline examples (YAML)
-TODO
