@@ -1,6 +1,6 @@
 ## Getting started
 
-* [Home](https://github.com/Dinomite-Studios/unity-build-task/wiki)
+* [Overview](https://github.com/Dinomite-Studios/unity-build-task/wiki)
 * [Setup Windows Agent](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup-Windows-Agent)
 * [Setup macOS Agent](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup-macOS-Agent)
 
