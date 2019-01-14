@@ -6,9 +6,17 @@ Once you have the file in place, open it for editing in a text editor and add th
 
 ![environment variable definition](https://github.com/Dinomite-Studios/unity-build-task/blob/master/Wiki/agent_setup_mac_os_env_file_content.png)
 
-Now that you have configured the agent's environment variables as needed for the Unity build task to work, you can start the agent. Open a Windows PowerShell window and navigate to the agent's root directory. Then type:
+Now that you have configured the agent's environment variables as needed for the Unity build task to work, you can start the agent. Open a Terminal window and navigate to the agent's root directory. Now exectute the following command:
 
-`.\run`
+`./svc.sh stop`
+
+If you get a message `*.plist: No such file or directory`, please execute the following:
+
+`./svc.sh install`
+
+This will install the agent as a service on the agent. Next run:
+
+`./svc.sh start`
 
 to run the agent. If your agent was already running, make sure to restart it properly for the change to take effect. Open your Azure DevOps organization in a browser of your choice and in the `Organization settings` under `Agent pools` select your agent pool and find the right agent. Verify it's online and under capabilities verify it has the Unity editors folder location environment variable set.
 
