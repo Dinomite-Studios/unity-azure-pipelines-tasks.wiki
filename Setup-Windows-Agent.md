@@ -10,6 +10,6 @@ Now that you have configured the agent's environment variables as needed for the
 
 `.\run`
 
-to run the agent. Open your Azure DevOps organization in a browser of your choice and in the `Organization settings` under `Agent pools` select your agent pool and find the right agent. Verify it's online and under capabilities verify it has the Unity editors folder location environment variable set.
+to run the agent. If your agent was already running, make sure to restart it properly for the change to take effect. Open your Azure DevOps organization in a browser of your choice and in the `Organization settings` under `Agent pools` select your agent pool and find the right agent. Verify it's online and under capabilities verify it has the Unity editors folder location environment variable set.
 
 ![agent capabilities overview](https://github.com/Dinomite-Studios/unity-build-task/blob/master/Wiki/agent_setup_azure_capabilities.PNG)
