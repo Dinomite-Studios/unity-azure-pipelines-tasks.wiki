@@ -4,7 +4,7 @@ Please follow the official documentation on how to ["Deploy an agent on Windows"
 
 Once you have the file in place, open it for editing in a text editor and add the environment variable `UNITYHUB_EDITORS_FOLDER_LOCATION` to it and set the value to the path where all your editors can be found.
 
-![environment variable definition](https://github.com/Dinomite-Studios/unity-build-task/blob/master/Wiki/agent_setup_mac_os_env_file_content.PNG)
+![environment variable definition](https://github.com/Dinomite-Studios/unity-build-task/blob/master/Wiki/agent_setup_mac_os_env_file_content.png)
 
 Now that you have configured the agent's environment variables as needed for the Unity build task to work, you can start the agent. Open a Windows PowerShell window and navigate to the agent's root directory. Then type:
 
