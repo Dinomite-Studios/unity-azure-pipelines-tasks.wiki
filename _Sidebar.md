@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/Dinomite-Studios/unity-build-task/wiki)
 * [Setup Windows Agent](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup-Windows-Agent)
-* [Setup Mac Agent](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup-Mac-Agent)
+* [Setup macOS Agent](https://github.com/Dinomite-Studios/unity-build-task/wiki/Setup-macOS-Agent)
 
 ## Pipeline examples (Visual Designer)
 
